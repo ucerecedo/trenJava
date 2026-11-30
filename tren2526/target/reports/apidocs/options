@@ -1,0 +1,23 @@
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'H:/_PROG_2526/ExerciciosJava/UD3_Exercicios/tren2526/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'H:/_PROG_2526/ExerciciosJava/UD3_Exercicios/tren2526/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'tren2526 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'tren2526 1.0-SNAPSHOT API'
